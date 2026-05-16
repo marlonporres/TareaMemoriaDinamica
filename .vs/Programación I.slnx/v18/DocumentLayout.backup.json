@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marlo\\source\\repos\\Tarea memoria din\u00E1mica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D174EC9C-E46C-4948-942B-0E545F0294B1}|..\\Listas enlazadas con objetos en C\u002B\u002B\\Listas enlazadas con objetos en C\u002B\u002B.vcxproj|C:\\Users\\marlo\\source\\repos\\Listas enlazadas con objetos en C\u002B\u002B\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7301A389-1502-4CE0-8317-C86B83339E5B}|Tarea memoria din\u00E1mica.vcxproj|C:\\Users\\marlo\\source\\repos\\Tarea memoria din\u00E1mica\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7301A389-1502-4CE0-8317-C86B83339E5B}|Tarea memoria din\u00E1mica.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\marlo\\source\\repos\\Listas enlazadas con objetos en C\u002B\u002B\\main.cpp",
+              "RelativeDocumentMoniker": "..\\Listas enlazadas con objetos en C\u002B\u002B\\main.cpp",
+              "ToolTip": "C:\\Users\\marlo\\source\\repos\\Listas enlazadas con objetos en C\u002B\u002B\\main.cpp",
+              "RelativeToolTip": "..\\Listas enlazadas con objetos en C\u002B\u002B\\main.cpp",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T19:24:15.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\marlo\\source\\repos\\Tarea memoria din\u00E1mica\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\marlo\\source\\repos\\Tarea memoria din\u00E1mica\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAIwJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-12T23:19:54.141Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

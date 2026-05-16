@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Ejercicios_clase_16_05/Ejercicios_clase_16_05.vcxproj" Id="bfdf0f18-1d94-476d-93c0-13e70afa1ba3" />
+  <Project Path="../Listas enlazadas con objetos en C++/Listas enlazadas con objetos en C++.vcxproj" Id="d174ec9c-e46c-4948-942b-0e545f0294b1" />
+  <Project Path="Tarea memoria dinámica.vcxproj" Id="7301a389-1502-4ce0-8317-c86b83339e5b" />
+</Solution>

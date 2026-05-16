@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\marlo\source\repos\Tarea memoria dinámica\main.cpp(87,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Tarea memoria dinámica.vcxproj -> C:\Users\marlo\source\repos\Tarea memoria dinámica\x64\Debug\Tarea memoria dinámica.exe
