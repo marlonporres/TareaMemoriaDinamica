@@ -30,3 +30,16 @@
 *.exe
 *.out
 *.app
+
+# Carpetas de Visual Studio y compilación
+.vs/
+x64/
+Debug/
+Release/
+
+# Archivos de configuración local del usuario
+*.user
+*.suo
+*.db
+*.ipch
+*.vsidx
