@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Ejercicios en clase/Ejercicios en clase.vcxproj" />
+  <Project Path="../Ejercicios_clase_16_05/Ejercicios_clase_16_05.vcxproj" />
+  <Project Path="../Listas enlazadas con objetos en C++/Listas enlazadas con objetos en C++.vcxproj" />
+  <Project Path="../SistemaUniversidad/SistemaUniversidad.vcxproj" />
+  <Project Path="../Tarea memoria dinámica.vcxproj" />
+  <Project Path="../Tarea_Reproductor_Musica/Tarea_Reproductor_Musica.vcxproj" />
+  <Project Path="Solucion_Programacion_I.vcxproj" />
+</Solution>
